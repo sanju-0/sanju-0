@@ -123,8 +123,7 @@ public class Sanju {
  
 **AI pair programmers:** GitHub Copilot · Claude Code
  
-</div> 
----
+</div>
  
 ## 🔥 Open a Pull Request on My Life
  
